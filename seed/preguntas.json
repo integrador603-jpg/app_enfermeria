@@ -1,0 +1,737 @@
+{
+ "guardia-1": {
+  "titulo": "Triage y recepción",
+  "items": [
+   {
+    "texto": "¿Con qué criterio se ordena la atención en triage?",
+    "opciones": [
+     "Orden de llegada",
+     "Gravedad y riesgo clínico",
+     "Edad gestacional",
+     "Turno programado"
+    ],
+    "correcta": 1,
+    "explicacion": "El triage prioriza por gravedad; el orden de llegada solo desempata dentro del mismo nivel."
+   },
+   {
+    "texto": "Embarazada de 34 semanas con TA 165/112 y cefalea. ¿Qué corresponde?",
+    "opciones": [
+     "Que espere su turno en box",
+     "Repetir la TA en una hora",
+     "Prioridad máxima y aviso médico inmediato",
+     "Dar un analgésico y reevaluar"
+    ],
+    "correcta": 2,
+    "explicacion": "TA ≥160/110 con síntomas es una emergencia hipertensiva con riesgo de eclampsia."
+   },
+   {
+    "texto": "¿Cuál NO es un signo de alarma obstétrica?",
+    "opciones": [
+     "Metrorragia abundante",
+     "Convulsiones",
+     "Ausencia de movimientos fetales",
+     "Náuseas leves en el primer trimestre"
+    ],
+    "correcta": 3,
+    "explicacion": "Las náuseas leves del primer trimestre son esperables; las otras requieren atención inmediata."
+   },
+   {
+    "texto": "Una paciente clasificada como no urgente que espera atención…",
+    "opciones": [
+     "No se reevalúa hasta la consulta",
+     "Se reevalúa periódicamente y se reclasifica si cambia",
+     "Se va de alta",
+     "Se deriva sin evaluar"
+    ],
+    "correcta": 1,
+    "explicacion": "El estado puede cambiar en la espera: la reevaluación periódica es parte del triage."
+   }
+  ]
+ },
+ "guardia-2": {
+  "titulo": "Shock room",
+  "items": [
+   {
+    "texto": "Definición clásica de hemorragia posparto tras parto vaginal:",
+    "opciones": [
+     "Pérdida ≥250 ml",
+     "Pérdida ≥500 ml",
+     "Pérdida ≥1500 ml",
+     "Cualquier sangrado"
+    ],
+    "correcta": 1,
+    "explicacion": "≥500 ml en parto vaginal, ≥1000 ml en cesárea, o cualquier pérdida con inestabilidad hemodinámica."
+   },
+   {
+    "texto": "Primeras acciones de enfermería ante una hemorragia posparto:",
+    "opciones": [
+     "Esperar el laboratorio",
+     "Pedir ayuda / activar código, 2 vías gruesas, masaje uterino y signos vitales",
+     "Trendelenburg y esperar",
+     "Líquidos por boca"
+    ],
+    "correcta": 1,
+    "explicacion": "Se activa al equipo y se actúa en paralelo: accesos venosos, masaje uterino, controles."
+   },
+   {
+    "texto": "Embarazada de más de 20 semanas hipotensa en la camilla. ¿Qué posición?",
+    "opciones": [
+     "Decúbito supino estricto",
+     "Desplazamiento uterino a la izquierda o decúbito lateral izquierdo",
+     "Sentada a 90°",
+     "Decúbito prono"
+    ],
+    "correcta": 1,
+    "explicacion": "El útero grávido comprime la vena cava; lateralizar mejora el retorno venoso."
+   },
+   {
+    "texto": "El carro de paro se verifica…",
+    "opciones": [
+     "Solo cuando se usa",
+     "Una vez por mes",
+     "Al inicio de cada turno y después de cada uso, con registro",
+     "Solo lo controla farmacia"
+    ],
+    "correcta": 2,
+    "explicacion": "Debe estar completo y operativo siempre; se deja constancia firmada."
+   }
+  ]
+ },
+ "guardia-3": {
+  "titulo": "Camas frías y boxes",
+  "items": [
+   {
+    "texto": "¿Cómo se identifica de forma segura a una paciente?",
+    "opciones": [
+     "Por el número de cama",
+     "Con dos identificadores: nombre completo y DNI o fecha de nacimiento",
+     "Por el diagnóstico",
+     "Preguntando \"¿usted es…?\""
+    ],
+    "correcta": 1,
+    "explicacion": "Se usan dos identificadores y se pide a la paciente que diga su nombre (pregunta abierta)."
+   },
+   {
+    "texto": "Paciente en cama fría que se taquicardiza e hipotensa:",
+    "opciones": [
+     "Seguir observando",
+     "Reevaluar, avisar al médico y escalar a shock room",
+     "Esperar el cambio de turno",
+     "Solo registrarlo"
+    ],
+    "correcta": 1,
+    "explicacion": "Las camas frías son para pacientes estables; el deterioro exige escalar."
+   },
+   {
+    "texto": "Los 5 momentos de higiene de manos incluyen:",
+    "opciones": [
+     "Solo al llegar y al irse",
+     "Antes y después del contacto con la paciente, antes de tarea aséptica, tras fluidos y tras tocar su entorno",
+     "Solo si se rompen los guantes",
+     "Solo con suciedad visible"
+    ],
+    "correcta": 1,
+    "explicacion": "Son los 5 momentos de la OMS; los guantes no reemplazan la higiene de manos."
+   },
+   {
+    "texto": "El registro de enfermería en box se hace…",
+    "opciones": [
+     "Al final del turno de memoria",
+     "En el momento, con fecha, hora, controles y firma",
+     "Solo si hubo novedades",
+     "Lo hace el médico"
+    ],
+    "correcta": 1,
+    "explicacion": "El registro es contemporáneo, completo y firmado: es un documento legal."
+   }
+  ]
+ },
+ "utpr-1": {
+  "titulo": "Trabajo de parto",
+  "items": [
+   {
+    "texto": "El partograma sirve para…",
+    "opciones": [
+     "Facturar",
+     "Registrar gráficamente la evolución del trabajo de parto y detectar desvíos",
+     "Calcular la anestesia",
+     "Dar el alta"
+    ],
+    "correcta": 1,
+    "explicacion": "Permite ver de un vistazo la progresión y actuar a tiempo."
+   },
+   {
+    "texto": "Frecuencia cardíaca fetal basal normal:",
+    "opciones": [
+     "60–100 lpm",
+     "110–160 lpm",
+     "160–200 lpm",
+     "90–110 lpm"
+    ],
+    "correcta": 1,
+    "explicacion": "Fuera de 110–160 lpm se avisa y se evalúa."
+   },
+   {
+    "texto": "La oxitocina en infusión se administra…",
+    "opciones": [
+     "Por goteo libre",
+     "Con bomba de infusión, controlando dinámica uterina y FCF",
+     "Solo intramuscular",
+     "Sin controles"
+    ],
+    "correcta": 1,
+    "explicacion": "Es medicación de alto riesgo: dosis exacta y monitoreo materno-fetal."
+   },
+   {
+    "texto": "Con oxitocina, la paciente tiene más de 5 contracciones en 10 minutos:",
+    "opciones": [
+     "Aumentar la dosis",
+     "Reducir o suspender la infusión y avisar",
+     "Ignorarlo",
+     "Indicar deambular"
+    ],
+    "correcta": 1,
+    "explicacion": "La taquisistolia compromete la oxigenación fetal."
+   }
+  ]
+ },
+ "utpr-2": {
+  "titulo": "Recuperación quirúrgica",
+  "items": [
+   {
+    "texto": "Puérpera pos cesárea en recuperación: en la primera hora se controlan signos vitales, tono uterino y sangrado…",
+    "opciones": [
+     "Cada 4 horas",
+     "Cada 15 minutos",
+     "Solo al ingreso",
+     "Solo si hay dolor"
+    ],
+    "correcta": 1,
+    "explicacion": "La primera hora concentra el mayor riesgo de hemorragia."
+   },
+   {
+    "texto": "La escala de Aldrete se usa para…",
+    "opciones": [
+     "Valorar dolor",
+     "Decidir el alta de recuperación postanestésica",
+     "Riesgo de caídas",
+     "Nivel de conciencia neurológico"
+    ],
+    "correcta": 1,
+    "explicacion": "Valora actividad, respiración, circulación, conciencia y saturación."
+   },
+   {
+    "texto": "Útero blando por encima del ombligo con sangrado:",
+    "opciones": [
+     "Masaje uterino y aviso médico",
+     "Esperar",
+     "Indicar deambular",
+     "Bajar la cabecera y esperar"
+    ],
+    "correcta": 0,
+    "explicacion": "Sugiere atonía uterina, primera causa de hemorragia posparto."
+   },
+   {
+    "texto": "Tras anestesia raquídea, ¿qué sugiere retención urinaria?",
+    "opciones": [
+     "Globo vesical palpable sin micción",
+     "Fiebre",
+     "Tos",
+     "Hipo"
+    ],
+    "correcta": 0,
+    "explicacion": "Valorar diuresis y globo vesical es parte del control posoperatorio."
+   }
+  ]
+ },
+ "utpr-3": {
+  "titulo": "Legrado y recién nacido en sala",
+  "items": [
+   {
+    "texto": "Paciente Rh negativa luego de un legrado. ¿Qué verifica enfermería?",
+    "opciones": [
+     "Nada en particular",
+     "La indicación de inmunoglobulina anti-D dentro de las 72 h",
+     "Que ayune 24 h",
+     "Que no deambule"
+    ],
+    "correcta": 1,
+    "explicacion": "Previene la aloinmunización en futuros embarazos."
+   },
+   {
+    "texto": "Clampeo oportuno del cordón en recién nacido vigoroso:",
+    "opciones": [
+     "Inmediato",
+     "Entre 1 y 3 minutos",
+     "A los 10 minutos",
+     "Después del alumbramiento siempre"
+    ],
+    "correcta": 1,
+    "explicacion": "Mejora las reservas de hierro del recién nacido."
+   },
+   {
+    "texto": "Contacto piel a piel en recién nacido vigoroso:",
+    "opciones": [
+     "Inmediato tras el nacimiento",
+     "Después del baño",
+     "A las 24 h",
+     "Está contraindicado"
+    ],
+    "correcta": 0,
+    "explicacion": "Favorece termorregulación, vínculo e inicio de la lactancia."
+   },
+   {
+    "texto": "La vitamina K al recién nacido previene…",
+    "opciones": [
+     "La enfermedad hemorrágica del recién nacido",
+     "La ictericia",
+     "La hipoglucemia",
+     "Infecciones"
+    ],
+    "correcta": 0,
+    "explicacion": "Se administra a todo recién nacido."
+   }
+  ]
+ },
+ "uti-1": {
+  "titulo": "Paciente crítica obstétrica",
+  "items": [
+   {
+    "texto": "En preeclampsia grave, el sulfato de magnesio se indica para…",
+    "opciones": [
+     "Bajar la presión",
+     "Prevenir y tratar convulsiones (eclampsia)",
+     "Inducir el parto",
+     "Tratar infecciones"
+    ],
+    "correcta": 1,
+    "explicacion": "No es antihipertensivo: es neuroprotector anticonvulsivante."
+   },
+   {
+    "texto": "Signo de toxicidad por sulfato de magnesio:",
+    "opciones": [
+     "Abolición del reflejo rotuliano, FR <12 o diuresis baja",
+     "Hipertensión",
+     "Taquicardia",
+     "Fiebre"
+    ],
+    "correcta": 0,
+    "explicacion": "Se controlan reflejos, frecuencia respiratoria y diuresis durante toda la infusión."
+   },
+   {
+    "texto": "Antídoto del sulfato de magnesio:",
+    "opciones": [
+     "Naloxona",
+     "Gluconato de calcio",
+     "Flumazenil",
+     "Atropina"
+    ],
+    "correcta": 1,
+    "explicacion": "Debe estar disponible junto a la paciente."
+   },
+   {
+    "texto": "Diuresis mínima esperada en paciente crítica:",
+    "opciones": [
+     "0,5 ml/kg/h",
+     "5 ml/kg/h",
+     "0,1 ml/kg/h",
+     "No se controla"
+    ],
+    "correcta": 0,
+    "explicacion": "Por debajo indica hipoperfusión o falla renal: avisar."
+   }
+  ]
+ },
+ "uti-2": {
+  "titulo": "Dispositivos e infecciones",
+  "items": [
+   {
+    "texto": "Paciente en asistencia respiratoria mecánica, la cabecera se eleva…",
+    "opciones": [
+     "0°",
+     "30 a 45°",
+     "90°",
+     "Trendelenburg"
+    ],
+    "correcta": 1,
+    "explicacion": "Reduce el riesgo de neumonía asociada a ventilación."
+   },
+   {
+    "texto": "Prevención de bacteriemia por catéter venoso central:",
+    "opciones": [
+     "Cambiarlo cada 24 h",
+     "Higiene de manos, antisepsia con clorhexidina y evaluar a diario si sigue siendo necesario",
+     "Dejar la curación abierta",
+     "Usar la misma tubuladura una semana"
+    ],
+    "correcta": 1,
+    "explicacion": "Son medidas del paquete (bundle) de prevención."
+   },
+   {
+    "texto": "Rango de la escala de Glasgow:",
+    "opciones": [
+     "0–10",
+     "3–15",
+     "1–5",
+     "5–20"
+    ],
+    "correcta": 1,
+    "explicacion": "Valora apertura ocular, respuesta verbal y motora."
+   },
+   {
+    "texto": "Suena la alarma del monitor:",
+    "opciones": [
+     "Silenciarla y seguir",
+     "Evaluar a la paciente antes de silenciar",
+     "Desconectarla",
+     "Esperar que se detenga"
+    ],
+    "correcta": 1,
+    "explicacion": "La alarma es un aviso clínico hasta que se demuestre lo contrario."
+   }
+  ]
+ },
+ "uti-3": {
+  "titulo": "Alto riesgo y transfusión",
+  "items": [
+   {
+    "texto": "¿Qué fármacos requieren doble control independiente?",
+    "opciones": [
+     "Solo antibióticos",
+     "Medicación de alto riesgo: insulina, potasio, heparina, sulfato de magnesio",
+     "Ninguno",
+     "Solo los orales"
+    ],
+    "correcta": 1,
+    "explicacion": "Un error con estos fármacos puede ser grave o fatal."
+   },
+   {
+    "texto": "El cloruro de potasio concentrado…",
+    "opciones": [
+     "Puede darse en bolo",
+     "Nunca en bolo: siempre diluido y con bomba",
+     "Va por vía intramuscular",
+     "No requiere control"
+    ],
+    "correcta": 1,
+    "explicacion": "En bolo puede provocar un paro cardíaco."
+   },
+   {
+    "texto": "Antes de transfundir se verifica…",
+    "opciones": [
+     "Solo el grupo en la historia",
+     "Identidad de la paciente y de la unidad al pie de la cama, entre dos personas",
+     "Nada, lo hace hemoterapia",
+     "Solo la temperatura"
+    ],
+    "correcta": 1,
+    "explicacion": "La mayoría de las reacciones graves son por errores de identificación."
+   },
+   {
+    "texto": "Durante una transfusión aparece fiebre, escalofríos y disnea:",
+    "opciones": [
+     "Acelerar el goteo",
+     "Suspender, mantener la vía con solución fisiológica, avisar y notificar a hemoterapia",
+     "Dar antitérmico y seguir",
+     "Retirar la vía"
+    ],
+    "correcta": 1,
+    "explicacion": "Es una posible reacción transfusional."
+   }
+  ]
+ },
+ "int1-1": {
+  "titulo": "Embarazadas",
+  "items": [
+   {
+    "texto": "En amenaza de parto prematuro, los corticoides antenatales sirven para…",
+    "opciones": [
+     "Frenar las contracciones",
+     "Acelerar la maduración pulmonar fetal",
+     "Prevenir infecciones",
+     "Bajar la presión"
+    ],
+    "correcta": 1,
+    "explicacion": "Reducen el síndrome de dificultad respiratoria del recién nacido prematuro."
+   },
+   {
+    "texto": "La embarazada refiere menos movimientos fetales:",
+    "opciones": [
+     "Tranquilizarla y no hacer nada",
+     "Avisar y controlar la frecuencia cardíaca fetal",
+     "Indicar que coma algo y dormir",
+     "Esperar 24 h"
+    ],
+    "correcta": 1,
+    "explicacion": "Puede indicar compromiso fetal."
+   },
+   {
+    "texto": "Signos de alarma de preeclampsia:",
+    "opciones": [
+     "Cefalea, fotopsias o escotomas, dolor epigástrico",
+     "Hambre",
+     "Somnolencia leve después de comer",
+     "Prurito leve"
+    ],
+    "correcta": 0,
+    "explicacion": "Ante estos síntomas se controla la TA y se avisa."
+   },
+   {
+    "texto": "Hipoglucemia en embarazada con diabetes gestacional: glucemia menor a…",
+    "opciones": [
+     "70 mg/dl",
+     "120 mg/dl",
+     "150 mg/dl",
+     "200 mg/dl"
+    ],
+    "correcta": 0,
+    "explicacion": "Se trata según protocolo y se repite el control."
+   }
+  ]
+ },
+ "int1-2": {
+  "titulo": "Ginecología",
+  "items": [
+   {
+    "texto": "La deambulación precoz en el posoperatorio previene…",
+    "opciones": [
+     "Trombosis venosa profunda e íleo",
+     "Dolor de garganta",
+     "Ictericia",
+     "Fiebre siempre"
+    ],
+    "correcta": 0,
+    "explicacion": "También mejora la función respiratoria."
+   },
+   {
+    "texto": "El riesgo de caídas se valora…",
+    "opciones": [
+     "Solo al alta",
+     "Al ingreso y ante cambios en el estado de la paciente",
+     "Nunca",
+     "Solo en mayores de 80"
+    ],
+    "correcta": 1,
+    "explicacion": "Sedación, anemia o anestesia aumentan el riesgo."
+   },
+   {
+    "texto": "En paciente postrada, los cambios de posición se hacen…",
+    "opciones": [
+     "Cada 2 horas",
+     "Una vez por turno",
+     "Solo si lo pide",
+     "Cada 12 horas"
+    ],
+    "correcta": 0,
+    "explicacion": "Previenen lesiones por presión."
+   },
+   {
+    "texto": "Tras administrar un analgésico…",
+    "opciones": [
+     "No hace falta volver a valorar",
+     "Se reevalúa el dolor con escala numérica",
+     "Se espera al otro turno",
+     "Se da otro enseguida"
+    ],
+    "correcta": 1,
+    "explicacion": "Reevaluar permite saber si la analgesia funcionó."
+   }
+  ]
+ },
+ "int1-3": {
+  "titulo": "Puérperas",
+  "items": [
+   {
+    "texto": "El globo de seguridad de Pinard es…",
+    "opciones": [
+     "El útero contraído y firme tras el parto",
+     "Un tipo de sonda",
+     "La vejiga llena",
+     "Un signo de infección"
+    ],
+    "correcta": 0,
+    "explicacion": "Indica buena retracción uterina, que previene la hemorragia."
+   },
+   {
+    "texto": "¿Qué característica de los loquios es signo de alarma?",
+    "opciones": [
+     "Rojos los primeros días",
+     "Olor fétido",
+     "Disminución progresiva",
+     "Cambio de color con los días"
+    ],
+    "correcta": 1,
+    "explicacion": "Sugiere infección puerperal."
+   },
+   {
+    "texto": "Puérpera que empapa más de un apósito por hora:",
+    "opciones": [
+     "Es normal",
+     "Aviso médico inmediato y control de signos vitales",
+     "Cambiar apósitos y seguir",
+     "Darle de alta"
+    ],
+    "correcta": 1,
+    "explicacion": "Es sangrado excesivo."
+   },
+   {
+    "texto": "La conciliación de medicación al ingreso consiste en…",
+    "opciones": [
+     "Comparar la medicación habitual con la indicada y resolver diferencias",
+     "Dar todo lo que trae de su casa",
+     "Suspender todo",
+     "Preguntar solo alergias"
+    ],
+    "correcta": 0,
+    "explicacion": "Evita omisiones y duplicaciones."
+   }
+  ]
+ },
+ "int2-1": {
+  "titulo": "Puerperio",
+  "items": [
+   {
+    "texto": "Lactancia a demanda: ¿cuántas tomas en 24 h se esperan?",
+    "opciones": [
+     "2 a 3",
+     "8 a 12",
+     "Solo de día",
+     "Cada 6 horas exactas"
+    ],
+    "correcta": 1,
+    "explicacion": "Favorece la producción de leche y previene hipoglucemia del recién nacido."
+   },
+   {
+    "texto": "Puérpera con temperatura ≥38 °C:",
+    "opciones": [
+     "Normal tras el parto siempre",
+     "Signo de alarma: avisar y buscar foco",
+     "Solo abrigarla menos",
+     "Esperar al alta"
+    ],
+    "correcta": 1,
+    "explicacion": "Puede indicar endometritis, infección de herida o mastitis."
+   },
+   {
+    "texto": "Herida de cesárea: ¿qué se vigila?",
+    "opciones": [
+     "Solo el dolor",
+     "Enrojecimiento, calor, secreción o dehiscencia",
+     "Nada, la ve el cirujano",
+     "Solo al alta"
+    ],
+    "correcta": 1,
+    "explicacion": "Son signos de infección de sitio quirúrgico."
+   },
+   {
+    "texto": "Puérpera de 3 días con cefalea intensa y TA elevada:",
+    "opciones": [
+     "Es normal en el puerperio",
+     "La preeclampsia puede aparecer en el puerperio: avisar",
+     "Dar analgésico y alta",
+     "Indicar dormir"
+    ],
+    "correcta": 1,
+    "explicacion": "Puede presentarse hasta semanas después del parto."
+   }
+  ]
+ },
+ "int2-2": {
+  "titulo": "Recién nacido: luminoterapia y antibióticos",
+  "items": [
+   {
+    "texto": "Cuidados del recién nacido en luminoterapia:",
+    "opciones": [
+     "Cubrirlo con ropa",
+     "Proteger los ojos, exponer la mayor superficie de piel, rotar, controlar temperatura e hidratación",
+     "Apagarla de noche",
+     "Sin controles"
+    ],
+    "correcta": 1,
+    "explicacion": "Así se logra eficacia y se evitan complicaciones."
+   },
+   {
+    "texto": "Ictericia que aparece en las primeras 24 h de vida:",
+    "opciones": [
+     "Es fisiológica",
+     "Es patológica: avisar",
+     "Se espera al alta",
+     "Se trata con sol"
+    ],
+    "correcta": 1,
+    "explicacion": "Siempre requiere evaluación."
+   },
+   {
+    "texto": "Antibióticos en el recién nacido:",
+    "opciones": [
+     "Dosis por peso, doble control y horario estricto",
+     "Dosis de adulto",
+     "Sin horario",
+     "Por vía oral siempre"
+    ],
+    "correcta": 0,
+    "explicacion": "Los errores de dosis en neonatos tienen gran impacto."
+   },
+   {
+    "texto": "Posición segura para dormir del recién nacido:",
+    "opciones": [
+     "Boca abajo",
+     "Boca arriba",
+     "De costado con almohadas",
+     "Sentado"
+    ],
+    "correcta": 1,
+    "explicacion": "Reduce el riesgo de muerte súbita."
+   }
+  ]
+ },
+ "int2-3": {
+  "titulo": "Antirretrovirales y seguridad",
+  "items": [
+   {
+    "texto": "Recién nacido hijo de madre con VIH: la profilaxis antirretroviral se inicia…",
+    "opciones": [
+     "Al mes",
+     "Lo antes posible, en las primeras horas de vida, según indicación",
+     "Al alta",
+     "Solo si tiene síntomas"
+    ],
+    "correcta": 1,
+    "explicacion": "La precocidad es clave para prevenir la transmisión."
+   },
+   {
+    "texto": "Lactancia en madre con VIH según la normativa nacional:",
+    "opciones": [
+     "Se recomienda amamantar",
+     "Se recomienda no amamantar: fórmula e inhibición de la lactancia",
+     "Amamantar solo de noche",
+     "Es indistinto"
+    ],
+    "correcta": 1,
+    "explicacion": "Evita la transmisión por leche materna."
+   },
+   {
+    "texto": "Vacunas del recién nacido antes del alta:",
+    "opciones": [
+     "Hepatitis B (primeras 12 h) y BCG",
+     "Solo antigripal",
+     "Ninguna",
+     "Triple viral"
+    ],
+    "correcta": 0,
+    "explicacion": "Según el calendario nacional."
+   },
+   {
+    "texto": "Identificación madre-hijo:",
+    "opciones": [
+     "Solo al nacer",
+     "Verificar las pulseras en cada procedimiento y al egreso",
+     "Solo si hay dudas",
+     "No es necesaria en internación conjunta"
+    ],
+    "correcta": 1,
+    "explicacion": "Previene errores de identificación y egresos incorrectos."
+   }
+  ]
+ }
+}

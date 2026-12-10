@@ -1,0 +1,10 @@
+{
+  "name": "Inducción Enfermería",
+  "short_name": "Inducción",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbf7f6",
+  "theme_color": "#6b1d47",
+  "lang": "es-AR",
+  "icons": [{ "src": "/icono.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
